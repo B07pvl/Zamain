@@ -1,0 +1,128 @@
+/* ====== Общие стили ====== */
+body {
+    background: linear-gradient(135deg, #a8e6cf, #dcedc1);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+  }
+  
+  /* ====== Окно чата ====== */
+  .chat {
+    width: 420px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 2px solid #7ad97a;
+    transition: 0.3s ease;
+  }
+  
+  .chat:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* ====== Заголовок ====== */
+  .chat-header {
+    background: linear-gradient(90deg, #2D9A86, #f4ee4c);
+    text-align: center;
+    padding: 15px 0;
+    color: #fff;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+  
+  /* ====== Сообщения ====== */
+  .messages {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    background-color: #f9fff8;
+  }
+  
+  .message {
+    background: #e6ffe6;
+    color: #333;
+    padding: 10px 15px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    max-width: 80%;
+    word-wrap: break-word;
+  }
+  
+  .message.user {
+    background: #c8f7c5;
+    align-self: flex-end;
+    text-align: right;
+  }
+  
+  .message.bot {
+    background: #ffe3c6;
+    align-self: flex-start;
+  }
+  
+  /* ====== Поле ввода ====== */
+  .input-area {
+    display: flex;
+    border-top: 2px solid #e0f2e9;
+    background-color: #f2fff5;
+  }
+  
+  .input-area input {
+    flex: 1;
+    border: none;
+    padding: 14px;
+    font-size: 14px;
+    outline: none;
+    border-radius: 0;
+    background: transparent;
+    color: #333;
+  }
+  
+  .input-area button {
+    border: none;
+    background-color: #2D9A86;
+    color: #fff;
+    cursor: pointer;
+    padding: 0 18px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s ease;
+  }
+  
+  .input-area button:hover {
+    background-color: #2D9A86;
+  }
+  
+  /* ====== Кнопка микрофона ====== */
+  #micBtn {
+    background-color: #EEFE6D;
+    border-radius: 0 0 20px 0;
+    transition: 0.3s;
+  }
+  
+  #micBtn:hover {
+    background-color: #ff9966;
+  }
+  /* Плавное появление сообщений */
+.fade-in {
+    opacity: 0;
+    transform: translateY(10px);
+    animation: fadeInUp 0.6s ease forwards;
+  }
+  
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
